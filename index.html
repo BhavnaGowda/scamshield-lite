@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScamShield Lite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Language Selector -->
+  <div class="lang-select">
+    🌐 Language:
+    <select id="languageSelect">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="kn">ಕನ್ನಡ</option>
+    </select>
+  </div>
+
+  <h1 id="title">🛡️ ScamShield Lite</h1>
+  <p id="tagline" class="tagline">
+    Smart Detection of Online Scam Messages
+  </p>
+
+  <textarea
+    id="messageInput"
+    placeholder="Paste a suspicious message here (SMS, WhatsApp, Email)"
+  ></textarea>
+
+  <button id="checkBtn">Check Scam Risk</button>
+
+  <div class="voice-controls">
+    <button id="speakBtn" class="secondary">🔊 Read Result</button>
+    <button id="muteBtn" class="secondary">🔇 Mute</button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="result" class="hidden">
+
+    <div class="card">
+      <h2 id="riskLevel"></h2>
+      <p id="confidenceLabel">Risk Indicators Detected</p>
+      <div class="confidence-bar">
+        <div id="confidenceFill"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="redFlagsTitle"></h3>
+      <ul id="flags"></ul>
+    </div>
+
+    <div class="card">
+      <h3 id="whyTitle"></h3>
+      <p id="whyText"></p>
+    </div>
+
+    <div class="card checklist">
+      <div>
+        <h4 id="doTitle" class="do"></h4>
+        <ul id="doList"></ul>
+      </div>
+      <div>
+        <h4 id="dontTitle" class="dont"></h4>
+        <ul id="dontList"></ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🔗 Take Safe Action</h3>
+      <div class="links">
+        <a href="https://cybercrime.gov.in" target="_blank">🇮🇳 Cyber Crime Portal</a>
+        <a href="https://www.consumer.ftc.gov/scams" target="_blank">🌍 Global Scam Reporting</a>
+      </div>
+    </div>
+
+    <div class="privacy" id="privacyText"></div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
